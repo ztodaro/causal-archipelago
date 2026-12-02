@@ -191,3 +191,10 @@ from them before the tag.
   for DR4, and E10b is withdrawn from DR4 scoring. Recorded in
   AMENDMENT-5-2026-11-24.md, with the target in j1749-target.tsv and the
   hashes in AMENDMENT-5-SHA256.txt. The stamped files are unchanged.
+
+- 2026-12-02 (run spec, written after DR4 opened and before any target
+  row was pulled): run order, the cross-release identity rule Amendment 4
+  required, and three gaps filled after release (B1's chance sample, a
+  positional match for 20 GOLD stars, and a same-pairs B4 run). Recorded in
+  DR4-RUN-SPEC-2026-12-02.md, with its hash in DR4-RUN-SPEC-SHA256.txt.
+  The stamped files are unchanged.
