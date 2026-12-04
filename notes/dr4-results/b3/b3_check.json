@@ -1,0 +1,25 @@
+{
+ "b3_dr4_sha256": "6606682acf449590903582a979938d424065401da5b95774bcfb3862717d390b",
+ "capture_sha256": "95a6ea19d07f7c7fc51b03b6bd1b37512b2d16af67063f4f1e5dcfd0d5e2654a",
+ "surveys": {
+  "GALAH": {
+   "n_treatment_all": 1288,
+   "n_matched_C0": 1288,
+   "matched_subset_of_all": true,
+   "C0_clusters_all": 1058,
+   "stamped_C0_clusters": 1058,
+   "C0_match": true,
+   "C4_match": true
+  },
+  "APOGEE": {
+   "n_treatment_all": 4521,
+   "n_matched_C0": 4461,
+   "matched_subset_of_all": true,
+   "C0_clusters_all": 1605,
+   "stamped_C0_clusters": 1605,
+   "C0_match": true,
+   "C4_match": true
+  }
+ },
+ "passes": true
+}

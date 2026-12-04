@@ -1,0 +1,75 @@
+{
+ "script_sha256": "63d074c9d57c080709cecf10085717d30eb993abde714e9645a0e0bad48bb433",
+ "e1c_output_identical": true,
+ "path_check": {
+  "GALAH_C0": {
+   "recomputed": {
+    "treat": 1288,
+    "controls": 12877,
+    "clusters": 1058,
+    "med_treat": 0.1001,
+    "med_control": 0.2012,
+    "med_diff": -0.1011,
+    "boot_CI": [
+     -0.1182,
+     -0.0833
+    ],
+    "p": 2.51e-85
+   },
+   "stamped_med_diff": -0.1011,
+   "match": true
+  },
+  "GALAH_C4": {
+   "recomputed": {
+    "treat": 874,
+    "controls": 7197,
+    "clusters": 716,
+    "med_treat": 0.1042,
+    "med_control": 0.1589,
+    "med_diff": -0.0547,
+    "boot_CI": [
+     -0.082,
+     -0.0313
+    ],
+    "p": 9.05e-24
+   },
+   "stamped_med_diff": -0.0547,
+   "match": true
+  },
+  "APOGEE_C0": {
+   "recomputed": {
+    "treat": 4461,
+    "controls": 42952,
+    "clusters": 1597,
+    "med_treat": 0.0844,
+    "med_control": 0.1878,
+    "med_diff": -0.1034,
+    "boot_CI": [
+     -0.1182,
+     -0.0867
+    ],
+    "p": 0.0
+   },
+   "stamped_med_diff": -0.1034,
+   "match": false
+  },
+  "APOGEE_C4": {
+   "recomputed": {
+    "treat": 919,
+    "controls": 6150,
+    "clusters": 776,
+    "med_treat": 0.1047,
+    "med_control": 0.1373,
+    "med_diff": -0.0326,
+    "boot_CI": [
+     -0.0482,
+     -0.0164
+    ],
+    "p": 4.8e-13
+   },
+   "stamped_med_diff": -0.0326,
+   "match": true
+  }
+ },
+ "passes": false
+}
