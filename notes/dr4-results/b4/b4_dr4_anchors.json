@@ -1,0 +1,51 @@
+{
+ "script_sha256": "50d55f4be66eab67b928d31e0bc6e7be0e901fcfe9efe8876b244de2a298da0e",
+ "template_sha256": "a02d73afae55b96d2a27c8ebab2f7ade8eee732ff321fef53b0190630ddca2db",
+ "pairs": {
+  "total": 13233,
+  "ok": 12718,
+  "unmatched": 261,
+  "no_astrometry": 254,
+  "with_dr4_rv": 9429,
+  "without_dr4_rv": 3289,
+  "with_flagged_binary_component": 1765
+ },
+ "bins": {
+  "decision": 1359,
+  "calibration": 6628,
+  "flicker": 475,
+  "decision_with_rv": 1040,
+  "calibration_with_rv": 4690
+ },
+ "median_e_vtp": {
+  "decision": 0.0698,
+  "calibration": 0.0251
+ },
+ "anchors": {
+  "newton": {
+   "primary_ratio": [
+    1.0222,
+    0.9781,
+    1.0649
+   ],
+   "flicker_median": [
+    0.5971,
+    0.5547,
+    0.6307
+   ]
+  },
+  "mond": {
+   "primary_ratio": [
+    1.2218,
+    1.1678,
+    1.2736
+   ],
+   "flicker_median": [
+    0.7103,
+    0.6656,
+    0.7562
+   ]
+  }
+ },
+ "prediction_i_newton_below_1p115": true
+}
