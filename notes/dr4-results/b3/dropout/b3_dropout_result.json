@@ -1,0 +1,396 @@
+{
+ "spec": "B3-DROPOUT-SPEC-2026-12-04.md",
+ "b3_dr4_sha256": "6606682acf449590903582a979938d424065401da5b95774bcfb3862717d390b",
+ "script_sha256": "7f7619c229832dadcec3bb2423a82ef4673c12fdfb5ce2c37c2aa7266e35f63b",
+ "surveys": {
+  "GALAH": {
+   "C0": {
+    "tally": {
+     "survives": 774,
+     "fails_dv": 78,
+     "fails_dx": 274,
+     "unmatched": 14,
+     "no_astrometry": 148
+    },
+    "tally_matches_scored": true,
+    "kinematic_dropouts_vs_survivors": {
+     "n_A": 352,
+     "n_B": 774,
+     "excess_A": -0.0675,
+     "excess_A_CI": [
+      -0.0975,
+      -0.0341
+     ],
+     "excess_B": -0.1204,
+     "excess_B_CI": [
+      -0.1371,
+      -0.0961
+     ],
+     "delta": 0.0529,
+     "delta_CI": [
+      0.0109,
+      0.0867
+     ],
+     "n_boot_used": 1000
+    },
+    "fails_dx_vs_survivors": {
+     "n_A": 274,
+     "n_B": 774,
+     "excess_A": -0.0697,
+     "excess_A_CI": [
+      -0.1042,
+      -0.0353
+     ],
+     "excess_B": -0.1204,
+     "excess_B_CI": [
+      -0.1385,
+      -0.0961
+     ],
+     "delta": 0.0507,
+     "delta_CI": [
+      0.0083,
+      0.0866
+     ],
+     "n_boot_used": 1000
+    },
+    "fails_dv_vs_survivors": {
+     "n_A": 78,
+     "n_B": 774,
+     "excess_A": -0.0648,
+     "excess_A_CI": [
+      -0.127,
+      0.022
+     ],
+     "excess_B": -0.1204,
+     "excess_B_CI": [
+      -0.139,
+      -0.097
+     ],
+     "delta": 0.0556,
+     "delta_CI": [
+      -0.0138,
+      0.1421
+     ],
+     "n_boot_used": 1000
+    },
+    "data_dropouts_vs_survivors": {
+     "n_A": 162,
+     "n_B": 774,
+     "excess_A": -0.0817,
+     "excess_A_CI": [
+      -0.1279,
+      -0.0255
+     ],
+     "excess_B": -0.1204,
+     "excess_B_CI": [
+      -0.1384,
+      -0.0949
+     ],
+     "delta": 0.0387,
+     "delta_CI": [
+      -0.0123,
+      0.0925
+     ],
+     "n_boot_used": 1000
+    },
+    "median_distance_pc": {
+     "survivors": 326.2,
+     "kinematic_dropouts": 437.2,
+     "data_dropouts": 418.6
+    },
+    "reading_reported_only": "MIXED"
+   },
+   "C4": {
+    "tally": {
+     "survives": 517,
+     "fails_dv": 54,
+     "fails_dx": 198,
+     "unmatched": 3,
+     "no_astrometry": 102
+    },
+    "tally_matches_scored": true,
+    "kinematic_dropouts_vs_survivors": {
+     "n_A": 252,
+     "n_B": 517,
+     "excess_A": -0.0299,
+     "excess_A_CI": [
+      -0.0609,
+      0.0095
+     ],
+     "excess_B": -0.0771,
+     "excess_B_CI": [
+      -0.1012,
+      -0.0411
+     ],
+     "delta": 0.0472,
+     "delta_CI": [
+      0.0016,
+      0.0893
+     ],
+     "n_boot_used": 1000
+    },
+    "fails_dx_vs_survivors": {
+     "n_A": 198,
+     "n_B": 517,
+     "excess_A": -0.0304,
+     "excess_A_CI": [
+      -0.066,
+      0.0119
+     ],
+     "excess_B": -0.0771,
+     "excess_B_CI": [
+      -0.1013,
+      -0.0419
+     ],
+     "delta": 0.0467,
+     "delta_CI": [
+      0.0013,
+      0.0892
+     ],
+     "n_boot_used": 1000
+    },
+    "fails_dv_vs_survivors": {
+     "n_A": 54,
+     "n_B": 517,
+     "excess_A": -0.0205,
+     "excess_A_CI": [
+      -0.1102,
+      0.0879
+     ],
+     "excess_B": -0.0771,
+     "excess_B_CI": [
+      -0.1027,
+      -0.0413
+     ],
+     "delta": 0.0566,
+     "delta_CI": [
+      -0.0385,
+      0.1681
+     ],
+     "n_boot_used": 1000
+    },
+    "data_dropouts_vs_survivors": {
+     "n_A": 105,
+     "n_B": 517,
+     "excess_A": -0.0502,
+     "excess_A_CI": [
+      -0.0975,
+      0.0314
+     ],
+     "excess_B": -0.0771,
+     "excess_B_CI": [
+      -0.1004,
+      -0.0415
+     ],
+     "delta": 0.0269,
+     "delta_CI": [
+      -0.0309,
+      0.111
+     ],
+     "n_boot_used": 1000
+    },
+    "median_distance_pc": {
+     "survivors": 346.3,
+     "kinematic_dropouts": 433.2,
+     "data_dropouts": 440.5
+    },
+    "reading": "PURIFICATION"
+   }
+  },
+  "APOGEE": {
+   "C0": {
+    "tally": {
+     "survives": 2715,
+     "fails_dv": 197,
+     "fails_dx": 1186,
+     "unmatched": 107,
+     "no_astrometry": 256
+    },
+    "tally_matches_scored": true,
+    "kinematic_dropouts_vs_survivors": {
+     "n_A": 1383,
+     "n_B": 2715,
+     "excess_A": -0.1108,
+     "excess_A_CI": [
+      -0.1313,
+      -0.0888
+     ],
+     "excess_B": -0.1048,
+     "excess_B_CI": [
+      -0.1206,
+      -0.0886
+     ],
+     "delta": -0.006,
+     "delta_CI": [
+      -0.0265,
+      0.0164
+     ],
+     "n_boot_used": 1000
+    },
+    "fails_dx_vs_survivors": {
+     "n_A": 1186,
+     "n_B": 2715,
+     "excess_A": -0.1188,
+     "excess_A_CI": [
+      -0.1374,
+      -0.0948
+     ],
+     "excess_B": -0.1048,
+     "excess_B_CI": [
+      -0.1203,
+      -0.087
+     ],
+     "delta": -0.014,
+     "delta_CI": [
+      -0.0346,
+      0.0079
+     ],
+     "n_boot_used": 1000
+    },
+    "fails_dv_vs_survivors": {
+     "n_A": 197,
+     "n_B": 2715,
+     "excess_A": -0.0667,
+     "excess_A_CI": [
+      -0.1042,
+      -0.0293
+     ],
+     "excess_B": -0.1048,
+     "excess_B_CI": [
+      -0.1198,
+      -0.0897
+     ],
+     "delta": 0.0381,
+     "delta_CI": [
+      -0.0009,
+      0.0763
+     ],
+     "n_boot_used": 1000
+    },
+    "data_dropouts_vs_survivors": {
+     "n_A": 363,
+     "n_B": 2715,
+     "excess_A": -0.046,
+     "excess_A_CI": [
+      -0.0923,
+      0.0013
+     ],
+     "excess_B": -0.1048,
+     "excess_B_CI": [
+      -0.1222,
+      -0.0886
+     ],
+     "delta": 0.0588,
+     "delta_CI": [
+      0.0131,
+      0.1084
+     ],
+     "n_boot_used": 1000
+    },
+    "median_distance_pc": {
+     "survivors": 187.7,
+     "kinematic_dropouts": 278.3,
+     "data_dropouts": 250.8
+    },
+    "reading_reported_only": "RESHUFFLING"
+   },
+   "C4": {
+    "tally": {
+     "survives": 639,
+     "fails_dv": 48,
+     "fails_dx": 137,
+     "unmatched": 12,
+     "no_astrometry": 83
+    },
+    "tally_matches_scored": true,
+    "kinematic_dropouts_vs_survivors": {
+     "n_A": 185,
+     "n_B": 639,
+     "excess_A": -0.0031,
+     "excess_A_CI": [
+      -0.0395,
+      0.0362
+     ],
+     "excess_B": -0.0374,
+     "excess_B_CI": [
+      -0.0539,
+      -0.0175
+     ],
+     "delta": 0.0343,
+     "delta_CI": [
+      -0.0074,
+      0.0761
+     ],
+     "n_boot_used": 1000
+    },
+    "fails_dx_vs_survivors": {
+     "n_A": 137,
+     "n_B": 639,
+     "excess_A": -0.0036,
+     "excess_A_CI": [
+      -0.0534,
+      0.0543
+     ],
+     "excess_B": -0.0374,
+     "excess_B_CI": [
+      -0.0541,
+      -0.0182
+     ],
+     "delta": 0.0338,
+     "delta_CI": [
+      -0.0201,
+      0.0946
+     ],
+     "n_boot_used": 1000
+    },
+    "fails_dv_vs_survivors": {
+     "n_A": 48,
+     "n_B": 639,
+     "excess_A": 0.0008,
+     "excess_A_CI": [
+      -0.0622,
+      0.0829
+     ],
+     "excess_B": -0.0374,
+     "excess_B_CI": [
+      -0.0543,
+      -0.0191
+     ],
+     "delta": 0.0382,
+     "delta_CI": [
+      -0.0309,
+      0.1201
+     ],
+     "n_boot_used": 1000
+    },
+    "data_dropouts_vs_survivors": {
+     "n_A": 95,
+     "n_B": 639,
+     "excess_A": -0.0569,
+     "excess_A_CI": [
+      -0.0988,
+      -0.0101
+     ],
+     "excess_B": -0.0374,
+     "excess_B_CI": [
+      -0.0548,
+      -0.0168
+     ],
+     "delta": -0.0195,
+     "delta_CI": [
+      -0.0677,
+      0.0314
+     ],
+     "n_boot_used": 1000
+    },
+    "median_distance_pc": {
+     "survivors": 218.7,
+     "kinematic_dropouts": 254.7,
+     "data_dropouts": 232.4
+    },
+    "reading": "UNDETERMINED"
+   }
+  }
+ },
+ "gate_passes": true
+}
