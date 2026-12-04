@@ -1,0 +1,38 @@
+{
+ "script_sha256": "50d55f4be66eab67b928d31e0bc6e7be0e901fcfe9efe8876b244de2a298da0e",
+ "n_pairs": 13233,
+ "derived_max_rel_diff": {
+  "gN": 1.9562129693895258e-13,
+  "e_vtp": 4.907185768843192e-14,
+  "vcirc": 4.884981308350689e-14,
+  "dmean": 0.0,
+  "Mtot": 0.0,
+  "sep_vs_catalog_sepAU_max_rel": 9.781064846947629e-14
+ },
+ "anchors_reproduce_stamped": true,
+ "raw_ratio_reproduces_unsealed": {
+  "n_low": 1377,
+  "n_high": 6933,
+  "median_low": 0.6424,
+  "median_high": 0.5821,
+  "RATIO": 1.1036,
+  "CI95": [
+   1.0628,
+   1.1644
+  ]
+ },
+ "theta_position_max_rel": 1.1664285175516653e-06,
+ "dr3_basis_correct_ratio_reported_only": {
+  "n_low": 1377,
+  "n_high": 6933,
+  "median_low": 0.6435,
+  "median_high": 0.5813,
+  "RATIO": 1.1071,
+  "CI95": [
+   1.0462,
+   1.1616
+  ]
+ },
+ "template_n": 8140,
+ "passes": true
+}
