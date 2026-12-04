@@ -1,0 +1,41 @@
+{
+ "script_sha256": "177b39886d8b86ad44d6faa6cef820e8de35d68963c49d506f72f8577b9c1e03",
+ "cut_kms": 3.9081299421270534,
+ "reproduction": {
+  "max_abs_pred_diff": 3.552713678800501e-15,
+  "max_abs_resid_diff": 1.0658141036401503e-14
+ },
+ "n_field_rows": 930,
+ "n_field_unique": 890,
+ "n_conditional_unique": 17,
+ "rehearsal_dr3": {
+  "candidates_consistent": 21,
+  "conditional": {
+   "pooled_n": 17,
+   "pooled_k": 2,
+   "pooled_rate": 0.11764705882352941,
+   "n_own": 0,
+   "tier": "ABOVE",
+   "count": 21,
+   "expected": 2.588,
+   "q05": 0,
+   "q95": 5,
+   "p_at_least": 0.0,
+   "p_at_most": 1.0
+  },
+  "unconditional": {
+   "pooled_n": 873,
+   "pooled_k": 80,
+   "pooled_rate": 0.09163802978235967,
+   "n_own": 13,
+   "tier": "ABOVE",
+   "count": 21,
+   "expected": 1.881,
+   "q05": 0,
+   "q95": 4,
+   "p_at_least": 0.0,
+   "p_at_most": 1.0
+  }
+ },
+ "passes": true
+}

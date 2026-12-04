@@ -1,0 +1,1 @@
+SELECT source_id, ra, dec, parallax, pmra, pmdec, radial_velocity, radial_velocity_error, bp_rp, phot_g_mean_mag FROM gaiadr3.gaia_source WHERE 1 = CONTAINS(POINT('ICRS', ra, dec), CIRCLE('ICRS', 86.70894510456685, 52.93419214077384, 10.0)) AND parallax BETWEEN 13.258440644634403 AND 19.887660966951604 AND bp_rp BETWEEN 0.9647367 AND 1.3647367 AND radial_velocity IS NOT NULL
