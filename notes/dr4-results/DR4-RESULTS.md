@@ -34,4 +34,10 @@ GALAH C4 −0.0547 → −0.0771 and C0 −0.1011 → −0.1204; APOGEE C4 −0.
 
 Full result: `b3/B3-RESULT-2026-12-04.md`. Hashes: `b3/B3-RESULT-SHA256.txt`.
 
-## B4 — not yet run
+## B4-a — scored 4 December 2026
+
+**Both predictions hold. On the same 12,718 pairs, the DR4 ratio is 1.017 [0.967, 1.062], against a DR4 Newtonian anchor of 1.022 [0.978, 1.065] and a MOND-scale anchor of 1.222 [1.168, 1.274].**
+
+On DR3 the ratio was 1.104, where the noise model said Newtonian gravity would put it. DR4's velocity errors in the decision bin are about a third of DR3's, and the ratio fell by about the amount the model predicted. The flicker-bin excess is gone too. This is a same-pairs rerun, not a new sealed test, and the triple-star model remains unvalidated. B4-b, a DR4-selected sample, is deferred.
+
+Full result: `b4/B4-RESULT-2026-12-04.md`. Hashes: `b4/B4-RESULT-SHA256.txt`.

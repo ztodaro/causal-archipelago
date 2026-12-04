@@ -1,0 +1,51 @@
+{
+ "script_sha256": "50d55f4be66eab67b928d31e0bc6e7be0e901fcfe9efe8876b244de2a298da0e",
+ "anchors_sha256": "cbf9e7f3c76c9e422f9ad8937188446e7e4275ed82fbdfbee077963396578699",
+ "PRIMARY": {
+  "n_low": 1359,
+  "n_high": 6628,
+  "median_low": 0.5682,
+  "median_high": 0.5587,
+  "RATIO": 1.017,
+  "CI95": [
+   0.9673,
+   1.0621
+  ],
+  "vs_anchors": "newton: not excluded; mond: EXCLUDED"
+ },
+ "SECONDARY_flicker": {
+  "n": 475,
+  "MEDIAN": 0.5792,
+  "CI95": [
+   0.538,
+   0.6114
+  ],
+  "vs_anchors": "newton: not excluded; mond: EXCLUDED"
+ },
+ "variant_no_flagged_binary_component": {
+  "n_low": 1329,
+  "n_high": 5727,
+  "median_low": 0.5672,
+  "median_high": 0.5547,
+  "RATIO": 1.0225,
+  "CI95": [
+   0.9717,
+   1.0668
+  ],
+  "vs_anchors_all_pair_anchors": "newton: not excluded; mond: EXCLUDED"
+ },
+ "prediction_i": {
+  "newton_anchor": [
+   1.0222,
+   0.9781,
+   1.0649
+  ],
+  "dr3_newton": 1.115,
+  "holds": true
+ },
+ "prediction_ii": {
+  "verdict": "newton: not excluded; mond: EXCLUDED",
+  "holds": true,
+  "point_inside_newton_interval": true
+ }
+}
