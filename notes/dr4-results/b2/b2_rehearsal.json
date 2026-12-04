@@ -1,0 +1,41 @@
+{
+ "script_sha256": "0b0c03ea4b190ae9ffc1ff5c26dfc310baf52d0a54f23713db590696f60cdb46",
+ "mode": "rehearsal on the E8 table astrometry",
+ "summary": {
+  "n_targets": 221,
+  "n_matched_with_astrometry": 221,
+  "n_unmatched": 0,
+  "n_no_single_star_astrometry": 0,
+  "n_inside_window": 221,
+  "n_outside_window": 0,
+  "forecast_interval": [
+   218,
+   221
+  ],
+  "alarm_below": 215,
+  "inside_forecast": true,
+  "below_alarm": false,
+  "n_flagged_binary_all": 0,
+  "n_inside_and_not_flagged": 221,
+  "n_inside_with_null_flag": 0,
+  "by_route": {
+   "dr3_neighbourhood": {
+    "n": 201,
+    "matched": 201,
+    "inside": 201
+   },
+   "positional": {
+    "n": 20,
+    "matched": 20,
+    "inside": 20
+   }
+  }
+ },
+ "planted": {
+  "ambiguous_identity_unmatched": 1,
+  "null_parallax_no_astrometry": 1,
+  "shifted_pm_inside": 220,
+  "one_flag_set_inside_not_flagged": 220
+ },
+ "passes": true
+}
