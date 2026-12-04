@@ -18,7 +18,13 @@ Two stars left the window, both at the edge of the radial-action limit. Thirteen
 
 Full result: `b2/B2-RESULT-2026-12-04.md`. Hashes: `b2/B2-RESULT-SHA256.txt`.
 
-## B1 — not yet run
+## B1 — scored 4 December 2026
+
+**Tier: ABOVE chance. 16 of 22 R3 candidates have DR4 velocities within 3 km/s of the Crius 227 prediction; about 2.6 would be expected among motion-matched field stars.**
+
+Of the 17 candidates DR4 could test, 16 agree; one misses by 0.003 km/s. The other five lack a DR4 velocity, a match or a clean binary flag. All 22 had DR3 velocities and 21 already agreed, so this confirms coherence at DR4 precision rather than testing it for the first time. The conditional chance rate rests on 17 field stars.
+
+Full result: `b1/B1-RESULT-2026-12-04.md`. Hashes: `b1/B1-RESULT-SHA256.txt`.
 
 ## B3 — not yet run
 

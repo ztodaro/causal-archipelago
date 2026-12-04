@@ -1,0 +1,47 @@
+{
+ "script_sha256": "177b39886d8b86ad44d6faa6cef820e8de35d68963c49d506f72f8577b9c1e03",
+ "mode": "DR4",
+ "candidates": {
+  "n": 22,
+  "consistent": 16,
+  "status": {
+   "scored": 17,
+   "flagged_binary": 1,
+   "no_rv": 3,
+   "unmatched": 1
+  }
+ },
+ "field_status": {
+  "scored": 602,
+  "flagged_binary": 187,
+  "no_rv": 78,
+  "unmatched": 23
+ },
+ "conditional": {
+  "pooled_n": 17,
+  "pooled_k": 2,
+  "pooled_rate": 0.11764705882352941,
+  "n_own": 0,
+  "tier": "ABOVE",
+  "count": 16,
+  "expected": 2.588,
+  "q05": 0,
+  "q95": 5,
+  "p_at_least": 0.0,
+  "p_at_most": 1.0
+ },
+ "unconditional": {
+  "pooled_n": 873,
+  "pooled_k": 54,
+  "pooled_rate": 0.061855670103092786,
+  "n_own": 13,
+  "tier": "ABOVE",
+  "count": 16,
+  "expected": 1.221,
+  "q05": 0,
+  "q95": 3,
+  "p_at_least": 0.0,
+  "p_at_most": 1.0
+ },
+ "scored_tier": "ABOVE"
+}
