@@ -2,6 +2,22 @@
 
 One section per item, in the order of `notes/dr4-freeze/DR4-RUN-SPEC-2026-12-02.md`. Each item is scored once under its frozen rule. Corrections are appended with a date and never replace a number. Each item's full result sits in its own file, which is hashed and timestamped when it is written and is not edited afterwards.
 
+## Scorecard
+
+| Item | Frozen prediction | Outcome |
+| --- | --- | --- |
+| J1749 | Amendment 5 closing rule for one star | Binary, blend or kinematic non-member (epoch scatter 6.64 km/s; mean velocity agrees) |
+| B2 | 218 to 221 of 221 GOLD stars stay in the window | **Missed**: 203. Two left at the edge; 16 had no single-star DR4 astrometry or no match, 15 of them binaries |
+| B1 | R3 candidates agree with the Crius 227 prediction above chance | **Held**: 16 of 22, against about 2.6 by chance |
+| B3 | Orbit-matched excess at least as strong after DR4 re-selection | **Held** in GALAH and APOGEE |
+| B3 | Unmatched excess moves toward the orbit-matched one | **Missed** in GALAH and APOGEE |
+| B4-a | DR4 Newtonian anchor below 1.115 | **Held**: 1.022 |
+| B4-a | DR4 ratio inside the Newtonian anchor, outside the MOND-scale one | **Held**: 1.017 [0.967, 1.062] |
+
+Not scored: B3's purity number (withdrawn with E10b by Amendment 5) and B4-b (no DR4-selected wide-binary catalogue yet).
+
+Every item was rehearsed on DR3 data and stamped before its DR4 pull. Every script, analysis and write-up here is by Claude (Anthropic) at the owner's instruction; no second author has reviewed them.
+
 ## J1749 — scored 4 December 2026
 
 **Call: Binary, blend or kinematic non-member.**
