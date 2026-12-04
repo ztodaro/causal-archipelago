@@ -1,0 +1,34 @@
+{
+ "script_sha256": "0b0c03ea4b190ae9ffc1ff5c26dfc310baf52d0a54f23713db590696f60cdb46",
+ "mode": "DR4",
+ "summary": {
+  "n_targets": 221,
+  "n_matched_with_astrometry": 205,
+  "n_unmatched": 3,
+  "n_no_single_star_astrometry": 13,
+  "n_inside_window": 203,
+  "n_outside_window": 2,
+  "forecast_interval": [
+   218,
+   221
+  ],
+  "alarm_below": 215,
+  "inside_forecast": false,
+  "below_alarm": true,
+  "n_flagged_binary_all": 25,
+  "n_inside_and_not_flagged": 191,
+  "n_inside_with_null_flag": 0,
+  "by_route": {
+   "dr3_neighbourhood": {
+    "n": 201,
+    "matched": 200,
+    "inside": 185
+   },
+   "positional": {
+    "n": 20,
+    "matched": 18,
+    "inside": 18
+   }
+  }
+ }
+}
