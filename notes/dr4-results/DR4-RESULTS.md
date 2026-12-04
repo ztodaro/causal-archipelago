@@ -26,6 +26,12 @@ Of the 17 candidates DR4 could test, 16 agree; one misses by 0.003 km/s. The oth
 
 Full result: `b1/B1-RESULT-2026-12-04.md`. Hashes: `b1/B1-RESULT-SHA256.txt`.
 
-## B3 — not yet run
+## B3 — scored 4 December 2026
+
+**Prediction 1 (the orbit-matched C4 excess is at least as negative in the DR4-surviving pairs) HOLDS in both surveys. Prediction 2 (the unmatched C0 excess moves toward C4) MISSES in both.**
+
+GALAH C4 −0.0547 → −0.0771 and C0 −0.1011 → −0.1204; APOGEE C4 −0.0326 → −0.0374 and C0 −0.1034 → −0.1048. About 40% of pairs drop out, mostly at the 20 pc separation limit, where line-of-sight parallax noise dominates. Both statistics moved together, so the gap between them barely changed. The purity number is not scored (Amendment 5).
+
+Full result: `b3/B3-RESULT-2026-12-04.md`. Hashes: `b3/B3-RESULT-SHA256.txt`.
 
 ## B4 — not yet run

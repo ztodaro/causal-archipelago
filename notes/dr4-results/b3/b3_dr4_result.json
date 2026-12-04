@@ -1,0 +1,114 @@
+{
+ "script_sha256": "6606682acf449590903582a979938d424065401da5b95774bcfb3862717d390b",
+ "mode": "DR4",
+ "surveys": {
+  "GALAH": {
+   "C0": {
+    "stats": {
+     "treat": 774,
+     "controls": 7739,
+     "clusters": 614,
+     "med_treat": 0.0825,
+     "med_control": 0.203,
+     "med_diff": -0.1204,
+     "boot_CI": [
+      -0.1382,
+      -0.0964
+     ],
+     "p": 4.15e-75
+    },
+    "n_treatment_e1c": 1288,
+    "n_surviving": 774,
+    "outcome": {
+     "survives": 774,
+     "fails_dv": 78,
+     "fails_dx": 274,
+     "unmatched": 14,
+     "no_astrometry": 148
+    }
+   },
+   "C4": {
+    "stats": {
+     "treat": 517,
+     "controls": 4316,
+     "clusters": 408,
+     "med_treat": 0.0816,
+     "med_control": 0.1586,
+     "med_diff": -0.0771,
+     "boot_CI": [
+      -0.1009,
+      -0.0449
+     ],
+     "p": 1.54e-24
+    },
+    "n_treatment_e1c": 874,
+    "n_surviving": 517,
+    "outcome": {
+     "survives": 517,
+     "fails_dv": 54,
+     "fails_dx": 198,
+     "unmatched": 3,
+     "no_astrometry": 102
+    }
+   },
+   "prediction_1_C4_at_least_as_negative": "HOLDS",
+   "prediction_2_C0_moves_toward_C4": "MISSES",
+   "C0_new_beyond_C4_E1c": false,
+   "C0_new_minus_C4_new": -0.0433
+  },
+  "APOGEE": {
+   "C0": {
+    "stats": {
+     "treat": 2715,
+     "controls": 26361,
+     "clusters": 1194,
+     "med_treat": 0.084,
+     "med_control": 0.1888,
+     "med_diff": -0.1048,
+     "boot_CI": [
+      -0.1194,
+      -0.088
+     ],
+     "p": 5.02e-226
+    },
+    "n_treatment_e1c": 4461,
+    "n_surviving": 2715,
+    "outcome": {
+     "survives": 2715,
+     "fails_dv": 197,
+     "fails_dx": 1186,
+     "unmatched": 107,
+     "no_astrometry": 256
+    }
+   },
+   "C4": {
+    "stats": {
+     "treat": 639,
+     "controls": 4341,
+     "clusters": 548,
+     "med_treat": 0.099,
+     "med_control": 0.1364,
+     "med_diff": -0.0374,
+     "boot_CI": [
+      -0.0542,
+      -0.0172
+     ],
+     "p": 4.48e-13
+    },
+    "n_treatment_e1c": 919,
+    "n_surviving": 639,
+    "outcome": {
+     "survives": 639,
+     "fails_dv": 48,
+     "fails_dx": 137,
+     "unmatched": 12,
+     "no_astrometry": 83
+    }
+   },
+   "prediction_1_C4_at_least_as_negative": "HOLDS",
+   "prediction_2_C0_moves_toward_C4": "MISSES",
+   "C0_new_beyond_C4_E1c": false,
+   "C0_new_minus_C4_new": -0.0674
+  }
+ }
+}
